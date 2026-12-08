@@ -1,0 +1,120 @@
+# Định dạng: level|content|optionA|optionB|optionC|optionD|correctAnswer
+1|Câu tục ngữ "Thương cho roi cho vọt, ghét cho ngọt cho ..."?|Bạc|Vàng|Tiền|Bùi|D
+1|Người chế tạo đồ trang sức từ vàng, bạc, ... được gọi là gì?|Thợ xây|Thợ kim hoàn|Thợ điện|Thợ nề|B
+2|Đồ Sơn (Hải Phòng) nổi tiếng với lễ hội gì?|Chọi hổ|Chọi voi|Chọi lợn|Chọi trâu|D
+2|Đâu không phải từ dùng để chỉ màu sắc?|Cánh gián|Xám lông chuột|Xanh cổ vịt|Lợn sữa|D
+3|Cầu gì chỉ mọc sau mưa, lung linh bảy sắc, bắc vừa tới mây?|Cầu hôn|Cầu chì|Cầu vồng|Cầu cảng|C
+3|Trên bề mặt của la bàn từ, hướng Nam được ký hiệu bằng chữ cái tiếng Anh nào?|E|W|S|N|C
+4|Món chè kho truyền thống của người Hà Nội thường được làm từ loại đậu nào?|Đậu tương|Đậu xanh|Đậu đen|Đậu đỏ|B
+4|Câu nào sau đây khác nghĩa với các câu còn lại?|Có công mài sắt, có ngày nên kim|Kiến tha lâu cũng đầy tổ|Nước chảy đá mòn|Ăn xổi ở thì|D
+5|Mike Tyson là huyền thoại ở bộ môn nào?|Khiêu vũ thể thao|Bóng đá|Trượt băng nghệ thuật|Quyền anh|D
+5|Đâu là một học hàm trong hệ thống giáo dục?|Tiến sĩ|Phó giáo sư|Thạc sĩ|Cử nhân|B
+6|Loài cây nào được nhắc đến trong câu thơ: "Lá rơi thành chiếc quạt mo, cho thơm cơm nắm trước giờ ra quân"?|Cọ|Cau|Dừa|Chuối|B
+6|Loài vật nào được nhắc đến trong bài hát "Nhạc rừng" của nhạc sĩ Hoàng Việt?|Ếch|Ve|Dế|Ong|B
+7|Ligue 1 là giải bóng đá cấp độ cao nhất của nước nào?|Pháp|Đức|Anh|Hà Lan|A
+7|Quốc gia duy nhất ở Châu Á có lãnh thổ nằm hoàn toàn ở Nam Bán Cầu?|Brunei|Nhật Bản|Hàn Quốc|Timor Leste|D
+8|Nhà thơ nào từng tham gia chương trình "Gặp nhau cuối tuần" của VTV với vai diễn Bác sĩ Hoa Súng?|Anh Ngọc|Hoàng Nhuận Cầm|Phạm Tiến Duật|Vũ Quần Phương|B
+8|Cảng hàng không quốc tế Nội Bài đã từng mang tên gọi nào sau đây?|Sân bay Sóc Sơn|Sân bay Vĩnh Phúc|Sân bay Đa Phúc|Sân bay Phúc Thắng|C
+9|Địa phương nào dẫn đầu bảng xếp hạng bộ Chỉ số Đổi mới sáng tạo cấp địa phương 2025 theo công bố của Bộ Khoa học và Công nghệ?|TP.HCM|Quảng Ninh|Đà Nẵng|Hà Nội|D
+10|Tại lễ trao giải Grammy 2025, nữ nghệ sĩ nào đã vượt qua Sabrina Carpenter để giành giải "Nghệ sĩ mới xuất sắc nhất"?|Chappell Roan|Billie Eilish|Tyla|Olivia Rodrigo|A
+11|Tên gọi của tỉnh Lào Cai có ý nghĩa là gì?|Mây trắng|Phố cũ|Sông sâu|Rừng vàng|B
+12|Trong các kỉ địa chất sau của Trái Đất, kỉ nào bắt đầu muộn nhất?|Kỉ Devon|Kỉ Carbon|Kỉ Creta|Kỉ Neogen|D
+13|Thành phố cổ Petra (Jordan) từng là thủ đô của vương quốc cổ đại nào?|Phoenician|Byzantine|Ottoman|Nabataeans|D
+14|Tên gọi của virus Nipah bắt nguồn từ đâu?|Tên một con sông|Tên một ngôi làng|Tên một loài cây bản địa|Tên một loại dơi|B
+15|Câu "Đến ngày thắng lợi, nhân dân ta sẽ xây dựng lại đất nước ta đàng hoàng hơn, to đẹp hơn" được nêu trong văn kiện nào của Chủ tịch Hồ Chí Minh?|Lời kêu gọi đồng bào và chiến sĩ cả nước|Lời kêu gọi toàn quốc kháng chiến|Di chúc|Đường cách mệnh|A
+9|Kim loại nào dẫn điện tốt nhất ở điều kiện nhiệt độ phòng?|Vàng|Đồng|Bạc|Nhôm|C
+10|Hành tinh nào trong Hệ Mặt Trời có nhiều mặt trăng (vệ tinh tự nhiên) được xác nhận nhiều nhất tính đến hiện nay?|Sao Mộc|Sao Thổ|Sao Thiên Vương|Sao Hải Vương|B
+11|Tác phẩm "Truyện Kiều" của đại thi hào Nguyễn Du gồm bao nhiêu câu thơ lục bát?|3250|3254|3260|3248|B
+12|Sông nào dài nhất châu Á?|Sông Hoàng Hà|Sông Mê Kông|Sông Trường Giang|Sông Ấn|C
+13|Ai là người đầu tiên đặt chân lên Mặt Trăng vào năm 1969?|Buzz Aldrin|Neil Armstrong|Yuri Gagarin|Michael Collins|B
+14|Nguyên tố hóa học nào có ký hiệu là "W" (Wolfram)?|Vonfram|Bismuth|Thủy ngân|Thiếc|A
+15|Bức tranh nổi tiếng "Đêm đầy sao" (The Starry Night) là kiệt tác của danh họa nào?|Pablo Picasso|Claude Monet|Vincent van Gogh|Leonardo da Vinci|C
+
+1|Hành tinh nào trong Hệ Mặt Trời được mệnh danh là "Hành tinh Đỏ"?|Sao Kim|Sao Mộc|Sao Hỏa|Sao Thổ|C
+1|Tác giả của tác phẩm "Tắt đèn" là ai?|Nam Cao|Ngô Tất Tố|Vũ Trọng Phụng|Kim Lân|B
+2|Đâu là tên một loại nhạc cụ dân tộc truyền thống của Việt Nam chỉ có một dây?|Đàn tranh|Đàn nguyệt|Đàn tỳ bà|Đàn bầu|D
+2|Sông nào dài nhất thế giới?|Sông Amazon|Sông Nile|Sông Trường Giang|Sông Mê Kông|B
+3|Trong hình học không gian, hình có 6 mặt đều là hình vuông được gọi là gì?|Hình chóp|Hình lăng trụ|Hình lập phương|Hình hộp chữ nhật|C
+3|Thành phố nào ở nước ta được mệnh danh là "Thành phố ngàn hoa"?|Đà Lạt|Sapa|Hải Phòng|Nha Trang|A
+4|Nguyên tố hóa học nào mang duy trì sự sống và có ký hiệu là O?|Hydro|Nitơ|Cacbon|Oxy|D
+4|Con vật nào là biểu tượng của SEA Games 22 được tổ chức tại Việt Nam?|Sao la|Trâu vàng|Mèo|Chim lạc|B
+5|Cơ quan nào của cơ thể người có chức năng chính là lọc máu?|Tim|Phổi|Thận|Dạ dày|C
+5|Giỗ tổ Hùng Vương diễn ra vào ngày mùng 10 của tháng mấy Âm lịch?|Tháng Giêng|Tháng 3|Tháng 8|Tháng 12|B
+6|Ai là phi hành gia đầu tiên đặt chân lên Mặt Trăng?|Yuri Gagarin|Buzz Aldrin|Neil Armstrong|Michael Collins|C
+6|Bức tranh nổi tiếng "Mona Lisa" hiện đang được trưng bày ở bảo tàng nào?|Bảo tàng Louvre (Pháp)|Bảo tàng Prado (Tây Ban Nha)|Bảo tàng Anh (Anh)|Bảo tàng Metropolitan (Mỹ)|A
+7|Trong hóa học, muối ăn hằng ngày có công thức là gì?|HCl|NaCl|NaOH|H2SO4|B
+7|Bản tuyên ngôn độc lập "Bình Ngô đại cáo" do ai soạn thảo?|Lý Thường Kiệt|Trần Hưng Đạo|Nguyễn Trãi|Quang Trung|C
+8|Đại dương nào có diện tích lớn nhất trên Trái Đất?|Đại Tây Dương|Ấn Độ Dương|Bắc Băng Dương|Thái Bình Dương|D
+8|Quốc gia nào là quê hương của vũ điệu Tango?|Tây Ban Nha|Brazil|Argentina|Mexico|C
+9|Triều đại phong kiến cuối cùng của Việt Nam là triều đại nào?|Nhà Lê|Nhà Lý|Nhà Nguyễn|Nhà Trần|C
+9|Tỉnh nào có diện tích tự nhiên lớn nhất Việt Nam?|Nghệ An|Gia Lai|Sơn La|Thanh Hóa|A
+10|Ai được coi là người phát minh ra bóng đèn sợi đốt mang tính thương mại đầu tiên?|Nikola Tesla|Thomas Edison|Alexander Graham Bell|Albert Einstein|B
+10|Thế vận hội Olympic mùa hè năm 2024 được tổ chức tại thành phố nào?|Tokyo|London|Los Angeles|Paris|D
+11|Giải thưởng Nobel KHÔNG được trao cho lĩnh vực nào sau đây?|Vật lý|Hóa học|Toán học|Y học|C
+11|Hành tinh nào có nhiệt độ bề mặt nóng nhất trong Hệ Mặt Trời?|Sao Thủy|Sao Kim|Sao Hỏa|Sao Mộc|B
+12|Cuốn tiểu thuyết kinh điển "Trăm năm cô đơn" là tác phẩm của nhà văn nào?|Victor Hugo|Ernest Hemingway|Gabriel García Márquez|Mark Twain|C
+12|Trước khi đổi tên thành Tokyo, thủ đô của Nhật Bản được gọi là gì?|Kyoto|Osaka|Edo|Nara|C
+13|Đỉnh núi cao thứ hai trên thế giới (K2) nằm ở dãy núi nào?|Dãy Himalaya|Dãy Karakoram|Dãy Andes|Dãy Alps|B
+13|Vườn treo Babylon – một trong 7 kỳ quan thế giới cổ đại – nằm ở quốc gia hiện đại nào ngày nay?|Ai Cập|Iran|Syria|Iraq|D
+14|Định lý cuối cùng của Fermat nổi tiếng trong toán học đã được chứng minh bởi ai?|Pythagoras|Andrew Wiles|Isaac Newton|Carl Friedrich Gauss|B
+14|Ai là nữ Thủ tướng đầu tiên trong lịch sử của Vương quốc Anh, được mệnh danh là "Bà đầm thép"?|Theresa May|Angela Merkel|Margaret Thatcher|Indira Gandhi|C
+15|Khí nào chiếm tỷ lệ thể tích lớn nhất trong bầu khí quyển của Trái Đất (khoảng 78%)?|Oxy|Nitơ|Cacbonic|Argon|B
+15|Trong thần thoại Hy Lạp, vị thần nào là thần của biển cả và những trận động đất?|Zeus|Hades|Apollo|Poseidon|D
+1|Loài chim nào có kích thước lớn nhất thế giới hiện nay?|Chim cánh cụt hoàng đế|Đà điểu châu Phi|Đại bàng hói|Chim đà điểu Úc (Emu)|B
+1|Quốc gia nào có diện tích lãnh thổ lớn nhất thế giới?|Trung Quốc|Hoa Kỳ|Canada|Liên bang Nga|D
+2|Vị vua nào đã ra chiếu dời đô từ Hoa Lư về Thăng Long vào năm 1010?|Đinh Tiên Hoàng|Lê Hoàn|Lý Thái Tổ|Trần Thái Tông|C
+2|Tác giả của bài hát "Quốc ca" (Tiến quân ca) của nước Cộng hòa Xã hội Chủ nghĩa Việt Nam là ai?|Phạm Tuyên|Trịnh Công Sơn|Văn Cao|Hoàng Việt|C
+3|Một cây đàn piano tiêu chuẩn có tổng cộng bao nhiêu phím?|76|88|92|104|B
+3|Đỉnh núi Phan Xi Păng (Fansipan) – nóc nhà Đông Dương, nằm ở tỉnh nào của Việt Nam?|Lai Châu|Điện Biên|Yên Bái|Lào Cai|D
+4|Nhân vật chính trong bộ phim hoạt hình nổi tiếng "The Lion King" (Vua Sư Tử) của Disney tên là gì?|Mufasa|Scar|Simba|Timon|C
+4|Vịnh Hạ Long – Di sản thiên nhiên thế giới, thuộc tỉnh/thành phố nào?|Hải Phòng|Quảng Ninh|Nam Định|Thái Bình|B
+5|Loài động vật nào sau đây là động vật có vú biết bay duy nhất?|Sóc bay|Dơi|Chim én|Gà lôi|B
+5|Ai là Tổng bí thư đầu tiên của Đảng Cộng sản Việt Nam?|Hồ Chí Minh|Trần Phú|Lê Duẩn|Trường Chinh|B
+6|Nhà khoa học Alexander Fleming đã phát hiện ra loại thuốc kháng sinh nào đầu tiên trên thế giới?|Amoxicillin|Tetracycline|Penicillin|Streptomycin|C
+6|Sân vận động Old Trafford là sân nhà của câu lạc bộ bóng đá nổi tiếng nào?|Arsenal|Liverpool|Manchester City|Manchester United|D
+7|Vị anh hùng nào là người lãnh đạo cuộc khởi nghĩa Lam Sơn đánh đuổi quân Minh?|Lê Lợi|Nguyễn Trãi|Quang Trung|Trần Hưng Đạo|A
+7|Tổ chức Y tế Thế giới được viết tắt bằng tiếng Anh là gì?|WTO|WHO|UNICEF|UNESCO|B
+8|Tính đến nay, quốc gia nào xuất khẩu cà phê lớn thứ hai thế giới (thường chỉ đứng sau Brazil)?|Colombia|Indonesia|Việt Nam|Ethiopia|C
+8|Bức tranh nổi tiếng "Thiếu nữ bên hoa huệ" là sáng tác của họa sĩ nào?|Bùi Xuân Phái|Tô Ngọc Vân|Trần Văn Cẩn|Nguyễn Gia Trí|B
+9|Tác phẩm nào sau đây KHÔNG thuộc "Tứ đại danh tác" của văn học cổ điển Trung Quốc?|Tây Du Ký|Thủy Hử|Phong Thần Diễn Nghĩa|Tam Quốc Diễn Nghĩa|C
+9|Lục địa nào có diện tích tự nhiên nhỏ nhất thế giới?|Châu Âu|Châu Úc (Châu Đại Dương)|Châu Nam Cực|Châu Mỹ|B
+10|Trong cơ thể người trưởng thành, xương nào dài nhất và chắc khỏe nhất?|Xương cánh tay|Xương chày|Xương đùi|Xương sườn|C
+10|Đồng tiền chung của Liên minh châu Âu có tên gọi là gì?|Bảng Anh|USD|Euro|Franc|C
+11|Nơi sâu nhất của các đại dương trên Trái Đất (Rãnh Mariana) nằm ở đại dương nào?|Đại Tây Dương|Thái Bình Dương|Ấn Độ Dương|Bắc Băng Dương|B
+11|Ai là người phụ nữ đầu tiên và duy nhất tính đến nay đoạt 2 giải Nobel ở hai lĩnh vực khoa học khác nhau (Vật lý và Hóa học)?|Rosalind Franklin|Ada Lovelace|Dorothy Hodgkin|Marie Curie|D
+12|Thành phố nào hiện là thủ đô của nước Úc (Australia)?|Sydney|Melbourne|Canberra|Perth|C
+12|Phân tử DNA mang thông tin di truyền có cấu trúc không gian hình gì?|Chuỗi đơn|Chuỗi xoắn kép|Hình vòng|Cấu trúc chạc chữ Y|B
+13|Nhà soạn nhạc thiên tài Ludwig van Beethoven bị mất đi giác quan nào trong những năm tháng cuối đời nhưng vẫn sáng tác được những bản giao hưởng vĩ đại?|Thị giác|Thính giác|Vị giác|Khứu giác|B
+13|Hành tinh nào trong Hệ Mặt Trời quay quanh trục của chính nó với tốc độ nhanh nhất?|Sao Mộc|Sao Thổ|Trái Đất|Sao Kim|A
+14|Tên khai sinh của tác phẩm "Chí Phèo" do chính nhà văn Nam Cao đặt ban đầu là gì?|Đôi lứa xứng đôi|Làng Vũ Đại ngày ấy|Cái lò gạch cũ|Bá Kiến|C
+14|Ngày Quốc khánh của nước Pháp (kỷ niệm sự kiện phá ngục Bastille) là ngày nào?|4/7|14/7|1/9|11/11|B
+15|Trong thần thoại Bắc Âu, vị thần nào là thần sấm sét, sở hữu cây búa thần Mjolnir?|Odin|Loki|Heimdall|Thor|D
+15|Châu Phi được ngăn cách với châu Á bởi vùng biển nào?|Biển Đen|Biển Đỏ (Hồng Hải)|Biển Baltic|Biển Caribe|B
+2|Bác sĩ bó tay với bệnh gì?|Bệnh ung thư|Bệnh gãy tay|Bệnh hói đầu|Bệnh tương tư|B
+2|Nắng ba năm ta chưa hề bỏ bạn, là cái gì?|Cái ô|Vợ/Chồng|Cái bóng|Con chó|C
+3|Con gì đập thì sống, không đập thì chết?|Con muỗi|Con sông|Con tim|Con đường|C
+3|Cuốn lịch nào dài nhất?|Lịch vạn niên|Lịch sử|Lịch treo tường|Lịch để bàn|B
+4|Xã nào đông dân nhất?|Xã hội|Xã đàn|Xã giao|Xã tắc|A
+4|Con đường nào dài nhất?|Đường cao tốc|Đường xích đạo|Đường chân trời|Đường đời|D
+5|Cây gì càng để lâu càng thấp?|Cây tre|Cây thông|Cây nến (đèn cầy)|Cây chuối|C
+5|Cái gì người mua biết, người bán biết, người xài không bao giờ biết?|Vàng|Quan tài|Bảo hiểm|Thuốc độc|B
+6|Bỏ ngoài nướng trong, ăn ngoài bỏ trong là cái gì?|Bắp ngô|Khoai lang|Củ sắn|Hạt dẻ|A
+6|Trò gì càng chơi càng ra nước?|Bơi lội|Trượt băng|Cờ vua (ra nước cờ)|Lướt ván|C
+7|Bàn gì không có chân?|Bàn cờ|Bàn là|Bàn bạc|Bàn kính|C
+7|Cái gì đánh cha, đánh má, đánh anh, đánh chị, đánh em?|Bàn chải đánh răng|Kẻ trộm|Cây roi|Cơn bão|A
+8|Chữ gì bị lỗi ngay từ khi mới sinh ra?|Chữ M|Chữ Tệ|Chữ Ngốc|Chữ Lỗi|D
+8|Môn thể thao nào mà người chơi càng lùi thì càng dễ thắng?|Cử tạ|Nhảy xa|Bơi ngửa|Kéo co|D
+9|Ai là những người sở hữu "nhà di động" đầu tiên trên thế giới?|Tỷ phú|Chim chóc|Rùa và ốc sên|Nhện|C
+9|Cái gì bạn không mượn mà vẫn phải trả?|Tiền bạc|Lời cảm ơn|Tình cảm|Quần áo|B
+10|Tháng nào trong năm có 28 ngày?|Tháng 2|Tháng 3|Tháng 4|Tháng nào cũng có|D
+10|Cổ gì dài nhất?|Cổ hươu|Cổ cò|Cổ đại|Cổ tích|D
+11|Con gì sinh ra đã ồn ào?|Con vịt|Con la|Con ve|Con chó|B
+11|Cây gì thường chỉ có đúng 1 lá?|Cây nấm|Cây kim|Cây bàng|Cây cờ|D
+12|Loại bánh nào không thể ăn được?|Bánh xe|Bánh in|Bánh bò|Bánh gai|A
+12|Trong các loại nước sau, nước nào hoàn toàn không có cá?|Nước biển|Nước mặn|Nước lợ|Nước sôi|D
+13|Có cổ nhưng không có miệng là gì?|Cái chai|Cái bình|Cái áo sơ mi|Con cò|C
+13|Loại mắt nào sau đây không dùng để nhìn?|Mắt bão|Mắt cá chân|Mắt dứa|Tất cả các ý trên|D
+14|Hoa gì biết ăn, biết nói, biết hát?|Hoa lan|Hoa hậu|Hoa hồng|Hoa đồng tiền|B
+14|Loại quả nào luôn được gắn "5 sao"?|Quả táo|Quả bóng|Quả khế|Quả dứa|C
+15|Bác sĩ nha khoa sợ nhất điều gì ở bệnh nhân?|Răng sún|Răng sâu|Răng giả|Không có răng|D
+15|Con gì đầu con dê nhưng mình con ốc?|Con sơn dương|Con dốc|Con la|Con quái vật|B

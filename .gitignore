@@ -1,0 +1,16 @@
+# File biên dịch Java (không nên đẩy lên GitHub)
+*.class
+out/
+bin/
+
+# Cấu hình riêng của IDE (tránh xung đột khi máy khác mở project)
+.idea/
+*.iml
+.vscode/
+
+# File rác hệ điều hành & file tạm Office (khi mở file Word/PowerPoint trong docs/)
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+~$*.xlsx
